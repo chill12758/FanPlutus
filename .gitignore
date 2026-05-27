@@ -1,5 +1,6 @@
 .env
 .env.local
+.venv/
 .pytest_cache/
 __pycache__/
 *.pyc
@@ -10,6 +11,8 @@ data/
 logs/
 reports/
 .worktrees/
+sqlite_root_probe.db*
+报告/
 
 !src/data/
 !src/data/__init__.py
